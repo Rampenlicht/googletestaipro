@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Supabase QR Wallet",
+  "description": "A web application for user authentication where users can view their unique QR code and account balance after logging in. Built with React, TypeScript, and Supabase.",
+  "requestFramePermissions": []
+}
